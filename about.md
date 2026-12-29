@@ -16,7 +16,7 @@ permalink: /about/
             <p>My expertise spans enterprise AI agents, cloud infrastructure, and data platforms that power real-world applications.</p>
 
             <h4 style="margin-top: 40px;">Background</h4>
-            <p>15+ years in database engineering (Oracle), high availability & disaster recovery, real-time streaming architectures, and multi-cloud infrastructure. Today, I focus on:</p>
+            <p>My background spans Oracle database engineering, high availability and disaster recovery, real-time streaming, and multi-cloud infrastructure. Today, I focus on:</p>
             
             <ul style="list-style: none; padding-left: 0;">
                 <li style="padding: 8px 0;"><strong>🤖 Agentic AI</strong> — Multi-agent workflows, tool orchestration, reasoning patterns</li>
@@ -66,9 +66,9 @@ permalink: /about/
             <h4 style="margin-top: 40px;">Connect</h4>
             <p>
                 <strong>GitHub:</strong> <a href="https://github.com/vrajakishore">github.com/vrajakishore</a><br>
-                <strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/vrajakishore">linkedin.com/in/vrajakishore</a><br>
+                <strong>LinkedIn:</strong> <a href="{{ site.linkedin_url }}">LinkedIn profile</a><br>
                 <strong>Medium:</strong> <a href="https://medium.com/@vrajakishore">medium.com/@vrajakishore</a><br>
-                <strong>Email:</strong> <a href="mailto:vrajakishore@github.com">vrajakishore@github.com</a>
+                <strong>Email:</strong> <a href="mailto:{{ site.email }}">{{ site.email }}</a>
             </p>
 
             <p style="margin-top: 40px; padding-top: 30px; border-top: 1px solid var(--border); text-align: center; color: var(--text-light);">

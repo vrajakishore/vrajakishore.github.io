@@ -13,28 +13,36 @@ This is the home for my professional brand — **vraja-cloud-ai** — focused on
 
 ## Features
 
-- **Modern responsive design** using Materialize CSS
-- **Focused content** on AI, cloud, and data expertise
-- **Featured projects** showcasing real implementations
+- **Five illustrated chapters** from Microsoft back to Capgemini: a factory desk, a streaming switch on a bridge, a library, a server hall and a theatre
+- **Optional Three.js cutaways** with pause, replay and static alternatives
+- **Public projects** linked separately from employer work
 - **Technical writing** links to Medium articles
 - **Social integration** with GitHub, LinkedIn, Medium
 
 ## Local Development
 
-This site is built with **Jekyll** and **Materialize CSS**.
+GitHub Pages builds the site with Jekyll from the repository root. The homepage
+is static HTML with relative assets; Jekyll copies it unchanged. Other pages
+and posts still use the existing layouts.
 
-### Setup
+### Preview the homepage
 
 ```bash
-bundle install
-bundle exec jekyll serve
+python3 -m http.server 4173 --bind 127.0.0.1
 ```
 
-Visit `http://localhost:4000` to view locally.
+Open `http://127.0.0.1:4173/`. Use HTTP, not `file://`, for the SVG and ES
+modules. For the full site, run `jekyll serve` in an environment with a
+GitHub Pages-compatible Jekyll installation. This repo has no Gemfile.
 
 ### Structure
 
-- `index.html` — Landing page with sections
+- `index.html` — Career story, projects, writing and contact links
+- `img/studio.svg` — Five original scenes with a shared character; SVG fragments also serve as stills without JavaScript
+- `css/story.css` — Responsive layout and typography
+- `js/story.js` — Chapter selection, character poses, playback and fallback
+- `js/cutaway.js` — Three.js factory cutaway and in-scene transfers, loaded only for supported motion
+- `js/three/` — [Three.js r170](https://github.com/mrdoob/three.js/releases/tag/r170), unmodified ES module and MIT license
 - `about.md` — About page
 - `_config.yml` — Site configuration
 - `_layouts/` — Page templates
@@ -44,24 +52,20 @@ Visit `http://localhost:4000` to view locally.
 
 ## Content
 
-- **Home** — Hero section with intro and featured work
+- **Home** — Follow the [Foundry factory lab](https://github.com/vrajakishore/foundry-agents-workshop/tree/main/factory) from a simulated press overheating to a proposed work order awaiting supervisor approval. Scroll back through streaming, retrieval, recovery and event management.
 - **About** — Professional background and expertise
-- **Projects** — Featured implementations and repositories
+- **Projects** — [GhostTrace](https://github.com/vrajakishore/ghosttrace), an independent simulated toll investigation, leads the public work, followed by the Foundry Agents Workshop, Society Voice Gate and other examples.
 - **Writing** — Links to Medium articles
 - **Connect** — Social media links
 
 ## Links
 
 - **GitHub**: [github.com/vrajakishore](https://github.com/vrajakishore)
-- **LinkedIn**: [linkedin.com/in/vrajakishore](https://www.linkedin.com/in/vrajakishore)
+- **LinkedIn**: [linkedin.com/in/mvrajakishore](https://www.linkedin.com/in/mvrajakishore)
 - **Medium**: [medium.com/@vrajakishore](https://medium.com/@vrajakishore)
 - **Main Repo**: [github.com/vrajakishore/vrajakishore](https://github.com/vrajakishore/vrajakishore)
 
 ## License
 
 MIT License — See LICENSE.txt for details.
-
----
-
-**Built with Jekyll & Materialize CSS** | Last updated: May 2026
 
